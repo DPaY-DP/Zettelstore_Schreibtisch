@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
@@ -8,49 +8,77 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <title>Schreibtisch</title>
 </head>
-<script src="{{ url_for('static', filename='canvas.js') }}"></script>
 <body>
 
 {% if fehler %}
-    <p>Zettelstore ist aktuell nicht erreichbar.
+    <p class="status-message">Zettelstore ist aktuell nicht erreichbar.
     {{ fehler }}</p>
-{{ fehler }}</p>
 {% else %}
     <h1 class="headline">Hier stehen alle Zettel</h1>
-    <a href="{{ alte_ansicht_url }}">Zur alten Ansicht</a>
-    <p>Anzahl der Zettel: {{ anzahl_zettel }}</p>
 
-    <div class="header__search-container">
-        <input type="text" id="search-bar" class="header__search-input" placeholder="Search resources..." autocomplete="off" />
-        <span class="header__search-badge">Ctrl+K</span>
+    <div class="toolbar">
+        <a href="{{ alte_ansicht_url }}" class="toolbar-btn">Zur alten Ansicht</a>
+        <span id="zettel-count" data-total="{{ anzahl_zettel }}">Anzahl der Zettel: {{ anzahl_zettel }}</span>
+
+        <div class="header__search-container">
+            <input type="text" id="search-bar" class="header__search-input" placeholder="Zettel suchen..." autocomplete="off" />
+            <span class="header__search-badge">Ctrl+K</span>
+        </div>
+
+        <button id="sortBtn" class="toolbar-btn" onclick="toggleSort()">ID: aufsteigend ↑</button>
     </div>
-    <div class="schreibtischBoard">
-        {% for z in zettel %}
-            {% if z.x is defined and z.x >= 0 %}
-                {% set xPosition = z.x %}
-            {% else %}
-                {% set xPosition = 0 %}
-            {% endif %}
-            {% if z.y is defined and z.y >= 0 %}
-                {% set yPosition = z.y %}
-            {% else %}
-                {% set yPosition = 0 %}
-            {% endif %}
-            <div class="zettelKarte" style="left: {{ xPosition }}px; top: {{ yPosition }}px;">
-                <div class="zettelInhalt">
-                    <div class="zettelID">
-                        <a href="{{ z.link }}">{{ z.id }}</a>
+
+    {% if zettel %}
+        <p id="search-empty" class="search-empty is-hidden">Keine Treffer für die Suche gefunden.</p>
+
+        <div id="schreibtischBoard"
+             class="schreibtischBoard"
+             data-spalten="{{ spalten }}"
+             data-abstand-x="{{ abstand_x }}"
+             data-abstand-y="{{ abstand_y }}"
+             ondrop="dropHandler(event)"
+             ondragover="dragoverHandler(event)"
+             ondragenter="dragenterHandler(event)"
+             ondragleave="dragleaveHandler(event)">
+            {% for z in zettel %}
+                {% if z.x is defined and z.x >= 0 %}
+                    {% set xPosition = z.x %}
+                {% else %}
+                    {% set xPosition = 0 %}
+                {% endif %}
+                {% if z.y is defined and z.y >= 0 %}
+                    {% set yPosition = z.y %}
+                {% else %}
+                    {% set yPosition = 0 %}
+                {% endif %}
+                <div class="zettelKarte"
+                     id="{{ z.id }}"
+                     data-id="{{ z.id }}"
+                     draggable="true"
+                     ondragstart="dragstartHandler(event)"
+                     ondragend="dragendHandler()"
+                     style="left: {{ xPosition }}px; top: {{ yPosition }}px;{% if z.width is defined %} width: {{ z.width }}px;{% endif %}{% if z.height is defined %} height: {{ z.height }}px;{% endif %}">
+                    <div class="zettelInhalt">
+                        <div class="zettelID">{{ z.id }}</div>
+                        <div class="zettelTitel">
+                            <a href="{{ z.link }}" draggable="false">{{ z.titel }}</a>
+                        </div>
+                        {% if z.klasse %}
+                            <div class="zettelKlasse">{{ z.klasse }}</div>
+                        {% endif %}
                     </div>
-                    <div class="zettelTitel">
-                        {{ z.titel }}
-                    </div>
-                    <div class="zettelKlasse">
-                        {{ z.klasse }}
-                    </div>
+                    <div class="resize-handle"
+                         draggable="false"
+                         title="Ziehen zum Vergrößern/Verkleinern (Klick: +20px, Shift+Klick: -20px)"
+                         onmousedown="startResize(event, '{{ z.id }}')"></div>
                 </div>
-            </div>
-        {% endfor %}
-    </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="status-message">Keine Zettel vorhanden.</p>
+    {% endif %}
 {% endif %}
+
+<script src="{{ url_for('static', filename='canvas.js') }}"></script>
 </body>
 </html>

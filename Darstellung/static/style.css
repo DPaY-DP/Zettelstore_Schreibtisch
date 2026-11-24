@@ -1,121 +1,173 @@
-body{
-    font-size: large;
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    background-color: #f5f6f8;
+    color: #1f2937;
 }
 
-.headline{
+.headline {
+    margin: 0;
+    padding: 14px 20px;
     background-color: black;
-    border-bottom: 5px, block, purple;
-    padding-left: 0%;
+    border-bottom: 5px solid purple;
     color: white;
+    font-size: 1.5rem;
+}
+
+.status-message {
+    margin: 20px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 14px 20px;
+}
+
+.toolbar-btn {
+    display: inline-flex;
+    align-items: center;
+    height: 34px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 0.875rem;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.toolbar-btn:hover {
+    background-color: #e5e7eb;
+    border-color: #9ca3af;
+}
+
+.search-empty {
+    margin: 10px 20px;
+    color: #6b7280;
+    font-style: italic;
 }
 
 .schreibtischBoard {
     position: relative;
     min-width: 1120px;
     min-height: 75vh;
-    margin: 20px;
-
+    margin: 16px 20px 20px;
+    background-color: #ffffff;
+    background-image: radial-gradient(#cfd5df 1px, transparent 1px);
+    background-size: 20px 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
- .zettelKarte {
-     position: absolute;
-     background-color: antiquewhite;
-     border: 1px solid black;
-     border-radius: 5px;
-     width: 190px;
-     height: 95px;
- }
+.zettelKarte {
+    position: absolute;
+    background-color: antiquewhite;
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 190px;
+    height: 95px;
+    min-width: 120px;
+    min-height: 60px;
+    box-sizing: border-box;
+    overflow: hidden;
+    cursor: grab;
+    padding: 4px 16px 16px 6px;
+}
 
- .zettelInhalt{
-     margin-left: 5px;
- }
+.zettelInhalt {
+    margin-left: 2px;
+}
 
- .zettelID {
-     font-size: 10px;
- }
+.zettelID {
+    font-size: 10px;
+}
 
- .zettelTitel {
-     font-size: 20px
- }
+.zettelTitel {
+    font-size: 16px;
+    word-break: break-word;
+}
 
- .zettelKlasse {
-     font-size: 10px;
- }
+.zettelKlasse {
+    font-size: 10px;
+}
 
 .is-hidden {
-  display: none;
+    display: none;
 }
 
 .header__search-container {
-  position: relative;
-  width: 240px;
-  height: 34px;
-  display: flex;
-  align-items: center;
-  background-color: black;
-  border: 1px solid gray;
-  border-radius: 1px;
-  padding: 0 10px;
-  box-sizing: border-box;
-  transition: border-color 0.15s ease;
+    position: relative;
+    width: 240px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    background-color: #1f2937;
+    border: 1px solid #4b5563;
+    border-radius: 6px;
+    padding: 0 10px;
+    box-sizing: border-box;
+    transition: border-color 0.15s ease;
 }
 
 .header__search-container:focus-within {
-  border-color: blue;
-  outline: 1px solid blue;
+    border-color: #2563eb;
+    outline: 1px solid #2563eb;
 }
 
 .header__search-input {
-  width: 100%;
-  border: none;
-  outline: none;
-  background: transparent;
-  color: white;
-  font-size: 0.85rem;
-  font-family: inherit;
-  padding: 0;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 0.85rem;
+    font-family: inherit;
+    padding: 0;
 }
 
 .header__search-input::placeholder {
-  color: #aaa;
+    color: #aaa;
 }
 
 .header__search-badge {
-  font-size: 0.65rem;
-  font-weight: 600;
-  background-color: grey;
-  color: white;
-  padding: 1px 4px;
-  border-radius: 3px;
-  border: 1px solid black;
-  pointer-events: none;
-  flex-shrink: 0;
-}
-div1 {
-  width: 350px;
-  height: 70px;
-  padding: 10px;
-  border: 1px solid #aaaaaa;
-   position: relative;
+    font-size: 0.65rem;
+    font-weight: 600;
+    background-color: #4b5563;
+    color: white;
+    padding: 1px 5px;
+    border-radius: 4px;
+    border: 1px solid #374151;
+    pointer-events: none;
+    flex-shrink: 0;
 }
 
 .resize-handle {
-    width: 12px;
-    height: 12px;
-
-    background-color: blue;
-
+    width: 14px;
+    height: 14px;
+    background: linear-gradient(135deg, transparent 50%, #6b7280 50%);
+    opacity: 0.4;
     position: absolute;
-    right: 0;
-    bottom: 0;
-
+    right: 2px;
+    bottom: 2px;
     cursor: se-resize;
+    transition: opacity 0.15s ease;
 }
 
+.zettelKarte:hover .resize-handle,
+.resize-handle:hover {
+    opacity: 1;
+}
 
-.drop_class{
-  width: 360px;
-  height: 70px;
-  padding: 10px;
-  border: 1px solid #aaaaaa;
+.schreibtischBoard.is-dragover {
+    border-color: #2563eb;
+    background-color: #e8f0fe;
 }
