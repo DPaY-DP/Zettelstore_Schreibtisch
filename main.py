@@ -8,4 +8,4 @@ if __name__ == "__main__":
     #     enc = f.headers.get("Content-Encoding")
     #     data = f.read()
     #     print(data.decode("utf-8"))
-    schreibtisch_ui.app.run(port=config.PORT, debug=True)
+    schreibtisch_ui.app.run(port=config.PORT, debug=False, use_reloader=False)

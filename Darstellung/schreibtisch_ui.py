@@ -1,5 +1,4 @@
 from flask import Flask, jsonify, render_template, request
-
 import config
 from Logik import layoutverwaltung
 
