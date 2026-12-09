@@ -1,0 +1,33 @@
+id: 20261209114900
+title: kgrewe Zettel - Aufgabe 08
+role: slide
+syntax: zmk
+created: 20261209114939
+modified: 20261209120142
+
+|=Matrikelnummer|Familienname|Vorname|Benutzerkürzel
+|226763|Arendas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihensed
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##228504##|**G**rew**e**|**K**risti**n**|>>kgrewe>>
+
+==== Technik
+Rechnername:
+{{00000000000002}}
+Version des Zettelstores:
+{{00000000000001}}
+
+Screenshot:
+{{{20261209115000}}}
+
+Commit 1:
+[[Darstellung hinzugefügt. Einfache html oberfläche.|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/5652bdd91b732e6bccf1de6b1aa9c9d9180e5c23]]
+Commit 2:
+[[Persönliche Entwicklungsfähigkeit|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/aabb586229c44f0f89dff080fc18516c50fdceff]]
+Commit 3:
+[[Update README|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/2ebe23585cf2c95ffa3dfb31546f87c781703238]]
