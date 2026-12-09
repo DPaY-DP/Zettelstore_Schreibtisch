@@ -1,0 +1,28 @@
+id: 20261209103700
+title: SWT Aufgabe 8
+role: zettel
+syntax: zmk
+created: 20261209103725
+modified: 20261209110022
+
+|=Matrikelnummer|Familienname|Vorname|Benutzerkürzel
+|226763|Arendas|Lilly|larendas
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihensed
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226788|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##227287##|**F**inkbeine**r**|**T**o**m**|>>finkbeiner>>
+
+==== Technik
+
+Rechnername: {{00000000000002}}, Version: {{00000000000001}}
+
+{{{20261209105000}}}
+
+* [[Persönliche Entwicklungsfähigkeit|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/013c9b8aeda470356bdd31ee5802090f5d87aa23]]
+* [[Semesterprojekt: Kleine Anpassung an CSS und HTML|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/d143e4c78ea8f7998f23dda95f738d39a77d0ecf]]
+* [[Semesterprojekt: Versionen in der requirements.txt hinzugefügt
+|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/200bcc243f2d3e95d5edfc8934219a9e1465254f]]
