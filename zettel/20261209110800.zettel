@@ -3,7 +3,7 @@ title: Aufgabe8
 role: zettel
 syntax: zmk
 created: 20261209110838
-modified: 20261209112726
+modified: 20261209114424
 
 |=Matrikelnummer|=Familienname|=Vorname|=Benutzerkürzel
 |227287|Finkbeiner|Tom|finkbeiner
@@ -24,3 +24,7 @@ Version:{{00000000000001}}
 
 
 {{{20261209111400}}}
+
+* [[Anzahl der Zettel anzeigen bzw. Hinweis keine|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/6ac8f27359d89e4bf62dd4f15f8e69b626b7c5d2]]
+* [[klassenverwaltung Dockstring|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/5dfd431df9fd7c28a3b9cce28787e99f8a87b0ab]]
+* [[Zettel von Aufgabe 8|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/eb2ee37101a21e5303d3d031badc741e89582545]]
