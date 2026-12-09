@@ -1,0 +1,28 @@
+id: 20261209110801
+title: Aufgabe 8
+role: zettel
+syntax: zmk
+created: 20261209110840
+modified: 20261209115120
+
+|=Matrikelnummer|=Familienname|=Vorname|=Benutzerkürzel
+|226763|Arendas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihensed
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##228499##|**N**ab**h**|**R**enat**e**|>>rnabh>>
+
+==== Technik
+
+Rechnername: {{00000000000002}}
+Version: {{00000000000001}}
+
+{{{20261209111500}}}
+
+* [[Persönliche Entwicklungsfähigkeit|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/f8aeb5cf4754ea7f8dff43557abbfe57ba4026a6]]
+* [[Semesterprojekt: Merge remote-tracking branch 'origin/main' 1|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/4af6097b4e9c5efb78196228e58cb700247af41f]]
+* [[Semesterprojekt: layoutverwaltung aktualisiert|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/be73f2ed029868c250ceae47a2f7dc4a147b2d76]]
