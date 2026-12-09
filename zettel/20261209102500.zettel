@@ -3,7 +3,7 @@ title: Aufgabe8
 role: zettel
 syntax: zmk
 created: 20261209102502
-modified: 20261209104958
+modified: 20261209110208
 
 |=Matrikelnummer|Familienname|Vorname|Benutzerkuerzel
 |226763|Arendas|Lilly|larendas
@@ -21,7 +21,7 @@ modified: 20261209104958
 {{00000000000002}}
 {{00000000000001}}
 
-{{20261209104000}}
+{{{20261209104000}}}
 
 [[Commit1|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/3ffaadb42b3bad6a55324e8130cc0594eb76512a]]
 [[Commit2|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/966e9706be8786eb9f515525948b269c69798a9c]]
