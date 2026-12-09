@@ -1,0 +1,29 @@
+id: 20261201134400
+title: Nico zettel Aufgabe 08
+role: slide
+syntax: zmk
+created: 20261201134435
+modified: 20261209121300
+
+|=Matrikelnummer|Familienname|Vorname|Benutzerkürzel
+|226763|Arendeas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##226773##|**L**eihensede**r**|**N**ic**o**|>>nleihensed>>
+
+==== Technik
+Hostname: {{00000000000002}}
+
+Versionsnummer: {{00000000000001}}
+
+
+{{{20261209112600}}}
+
+* [[commit1|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/71cb51e9ebc714826d9c4e44a9d51f562eeb50df]]
+* [[commit2|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/7d3dc381be5152f2d695241a409686e716f32ff1]]
+* [[commit3|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/24bfe014a99e8ed0a7307f42bbf66e9838e49f6f]]
