@@ -1,0 +1,30 @@
+id: 20261209104400
+title: Gruppenmitglieder Gruppe 1
+role: zettel
+syntax: zmk
+created: 20261209104410
+modified: 20261209110313
+
+|=Matrikelnummer|=Familienname|=Vorname|=Benutzerkürzel
+|226763|Arendas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihensed
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226756|Sattler|Marco|msattler
+|##226778##|**R**eiman**n**|**C**hristop**h**|>>creimann>>
+
+==== Technik
+
+Rechnername: {{00000000000002}}
+
+Zettelstore-Version: {{00000000000001}}
+
+{{{20261209105400}}}
+
+==== Meine Commits
+* [[Ansichtswechsel: Button zur alten Ansicht und Zettel-Links|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/50040b2f5df0a2a6dae5ed0d276ead4f0f11d8c0]]
+* [[zettelstore schnittstelle implementiert|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/9a15cc66504b12e1e7d8a650365c6c2a00ef083e]]
+* [[Darstellungsschicht erstellt|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/92bfd08bb64a4b73a13c1c6346dc3c764b130445]]
