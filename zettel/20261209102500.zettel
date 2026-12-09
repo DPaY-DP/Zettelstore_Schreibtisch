@@ -1,0 +1,28 @@
+id: 20261209102500
+title: Aufgabe8
+role: zettel
+syntax: zmk
+created: 20261209102502
+modified: 20261209110208
+
+|=Matrikelnummer|Familienname|Vorname|Benutzerkuerzel
+|226763|Arendas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihensed
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|##226756##|**S**attle**r**|**M**arc**o**|>>msattler>>
+
+==== Technik
+
+{{00000000000002}}
+{{00000000000001}}
+
+{{{20261209104000}}}
+
+[[Commit1|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/3ffaadb42b3bad6a55324e8130cc0594eb76512a]]
+[[Commit2|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/966e9706be8786eb9f515525948b269c69798a9c]]
+[[Commit3|https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/dab5548f1d14f97a4e8f245de52bc0f5afa7ac76]]
