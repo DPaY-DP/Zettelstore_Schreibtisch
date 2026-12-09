@@ -1,0 +1,29 @@
+id: 20261209105600
+title: Aufgabe8
+role: slide
+syntax: zmk
+created: 20261209105602
+modified: 20261209114604
+
+|=Matrikelnummer|=Familienname|=Vorname|=Benutzerkürzel
+|226763|Arendas|Lilly|larendas
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226773|Leihenseder|Nico|nleihensed
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##226587##|**K**üs**t**|**N**il**s**|>>nkuest>>
+
+==== Technik
+
+Rechnername:{{00000000000002}}
+
+Version:{{00000000000001}}
+
+{{{20261209112300}}}
+
+* [[Commit 1 | https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/d9c7272282913dca0c446d3080c9f997be353ee0]]
+* [[Commit 2 | https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/e249c3a4a6b54ef685c6757bbd18ffc476a76320]]
+* [[Commit 3 | https://github.com/DPaY-DP/Zettelstore_Schreibtisch/commit/3c224f1ac8a8b58496aab9fbdd41da965356dad4]]
