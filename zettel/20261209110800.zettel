@@ -1,0 +1,26 @@
+id: 20261209110800
+title: Aufgabe8
+role: zettel
+syntax: zmk
+created: 20261209110838
+modified: 20261209112726
+
+|=Matrikelnummer|=Familienname|=Vorname|=Benutzerkürzel
+|227287|Finkbeiner|Tom|finkbeiner
+|228504|Grewe|Kristin|kgrewe
+|226587|Küst|Nils|nkuest
+|226773|Leihenseder|Nico|nleihenseder
+|228499|Nabh|Renate|rnabh
+|227309|Pfannenstiel|Dennis|dpfannen
+|226778|Reimann|Christoph|creimann
+|226756|Sattler|Marco|msattler
+|##226763##|**A**renda**s**|**L**ill**y**|>>larendas>>
+
+==== Technik
+
+
+Rechnername:{{00000000000002}}
+Version:{{00000000000001}}
+
+
+{{{20261209111400}}}
