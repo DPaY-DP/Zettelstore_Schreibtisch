@@ -1,0 +1,16 @@
+id: 20261216110200
+title: Testfälle für Schreibtischfunktion
+role: zettel
+syntax: zmk
+created: 20261216110200
+modified: 20261216111545
+
+=== Anforderung Ansichtswechsel: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8
+
+**Begründung:** Da es sich bei unserem Projekt um eine Erweiterung von dem Zettelstore handelt, ist es wichtig, dass der Nutzer jederzeit die Möglichkeit hat, verlustfreie Wechsel zwischen der ursprünglichen und der neuen Ansicht zu machen. Dieses Feature ist die zentrale Schnittstelle zwischen den beiden Ansichten für den Nutzer und daher ein Kernbestandteil unseres Projektes.
+
+
+
+=== Anforderung KURZBEZEICHNUNG_2: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_2
+
+=== Anforderung KURZBEZEICHNUNG_3: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_3
