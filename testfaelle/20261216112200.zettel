@@ -1,15 +1,26 @@
 id: 20261216112200
-title: TF-2 Zettel in alter Ansicht öffnen
+title: TF-2 Gleiche Zettel nach dem Wechsel
 role: test
 syntax: zmk
 created: 20261216112250
+modified: 20261216114917
 
 === Ziel
+Prüfung, ob die ursprüngliche Ansicht nach dem Wechsel dieselben und aktuellen Zettel anzeigt wie zuvor die Schreibtischansicht.  
 
 === Vorbedingung
+Der Zettelstore ist geöffnet und die Schreibtischansicht wird angezeigt. 
 
 === Testdaten
+* Neuer Zettel: Titel „Testzettel Ansichtswechsel“, Inhalt „Angelegt für TF-02“
+* Änderung am neuen Zettel: Inhalt wird geändert zu „Geändert für TF-02“
 
 === Schritte
+* Anzahl der in der Schreibtischansicht angezeigten Zettel notieren. 
+* In der Schreibtischansicht den Zettel „Testzettel Ansichtswechsel“ mit dem Inhalt „Angelegt für TF-02“ anlegen und speichern.
+* Den Inhalt dieses Zettels zu „Geändert für TF-02“ ändern und speichern.
+* Den Button „Ansicht wechseln“ anklicken.
+* In der ursprünglichen Ansicht die Anzahl der Zettel zählen und den Zettel „Testzettel Ansichtswechsel“ öffnen.
 
 === Erwartetes Ergebnis
+Die ursprüngliche Ansicht zeigt einen Zettel mehr als die vorher notierte Anzahl. Dazu soll Der Zettel „Testzettel Ansichtswechsel“ vorhanden sein und hat den Inhalt „Geändert für TF-02“.

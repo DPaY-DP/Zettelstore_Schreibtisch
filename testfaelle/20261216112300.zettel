@@ -1,15 +1,22 @@
 id: 20261216112300
-title: TF-3 Zetteldaten bleiben beim Wechsel unverändert
+title: TF-3 Button-Verhalten nach dem Wechsel
 role: test
 syntax: zmk
 created: 20261216112327
+modified: 20261216115729
 
 === Ziel
+Prüfung, ob der Button "Ansicht wechseln" nach dem Wechsel in die ursprüngliche Ansicht keine fehlerhaften Rückwechsel auslöst.
 
 === Vorbedingung
+Der Zettelstore ist geöffnet und die Schreibtischansicht wird angezeigt. 
 
 === Testdaten
+Keine Eingabewerte erforderlich.
 
 === Schritte
+* Den Button „Ansicht wechseln“ anklicken.
+* In der ursprünglichen Ansicht prüfen, ob der Button „Ansicht wechseln“ angezeigt wird.
 
 === Erwartetes Ergebnis
+Der Button "Ansicht wechseln" wird in der Zettelansicht nicht angezeigt.

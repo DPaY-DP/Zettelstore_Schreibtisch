@@ -3,13 +3,22 @@ title: TF-1 Wechsel zur alten Ansicht
 role: test
 syntax: zmk
 created: 20261216112115
+modified: 20261216113724
 
 === Ziel
+Es wird geprüft ob beim klicken auf den Butten "Ansicht wechseln" in der Schreibtischansicht die ursprüngliche Ansicht geöffnet wird. 
 
 === Vorbedingung
+Der Zettelstore ist geöffnet und die Schreibtischansicht wird angezeigt. 
 
 === Testdaten
+Eingabewerte sind hier nicht erforderlich. Es werden die vorinstallierten Zettel des Zettelstores verwendet. 
 
 === Schritte
+* Prüfen, ob der Button „Ansicht wechseln“ in der Schreibtischansicht sichtbar ist.
+* Den Button „Ansicht wechseln“ anklicken.
+* Die angezeigte Ansicht prüfen.
 
 === Erwartetes Ergebnis
+Der Button „Ansicht wechseln“ ist in der Schreibtischansicht sichtbar.
+Nach dem Klick wird die ursprüngliche Ansicht angezeigt.
