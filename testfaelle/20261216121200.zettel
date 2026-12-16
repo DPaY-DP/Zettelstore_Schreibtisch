@@ -1,0 +1,24 @@
+id: 20261216121200
+title: TF-7-Reload
+role: test
+syntax: zmk
+created: 20261216121235
+modified: 20261216125027
+
+=== Ziel
+Es wird geprüft, ob die neue Position eines verschobenen Zettels nach dem Reload der Seite und nach einem Neustart der Schreibtisch-Software gespeichert wird.
+
+=== Vorbedingung
+* Der Zettelstore ist geöffnet und die Schreibtischansicht wird angezeigt.
+* ein beliebiger Zettel angelegt
+
+=== Testdaten
+Keine Eingabewerte erforderlich.
+
+=== Schritte
+* Position des Zettels wird verändert
+* Zettelstore wird geschlossen
+* Zettelstore wird geöffnet
+
+=== Erwartetes Ergebnis
+* Zettel befindet sich an gleicher Position, wie vor dem schließen

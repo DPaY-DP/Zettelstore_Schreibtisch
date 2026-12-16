@@ -1,0 +1,26 @@
+id: 20261216122800
+title: TF-8-fehlerhafter Datentyp in der JSON Datei
+role: test
+syntax: zmk
+created: 20261216122851
+modified: 20261216122906
+
+=== Ziel
+Es wird geprüft, ob die neue Position eines verschobenen Zettels nach dem Reload der Seite und nach einem Neustart der Schreibtisch-Software erhalten bleibt.
+
+=== Vorbedingung
+* Der Zettelstore ist geöffnet und die Schreibtischansicht wird angezeigt.
+* layout.json existiert
+* ein beliebiger Zettel hat andere Koordinaten, als die Standarddaten in der JSON Datei
+
+=== Testdaten
+* einen beliebigen alphabetischen Charakter nach UTF-8
+=== Schritte
+# layout.json Datei öffnen in der Entwicklungsumgebung
+# eine beliebige Koordinate mit einem alphabetischen Charakter nach UTF-8 ergänzen
+# Datei abspeichern
+# Schreibtischansicht neu laden
+
+
+=== Erwartetes Ergebnis
+* alle Koordinaten aller Zettel werden wieder auf ihre Ursprungskoordinaten zurückgesetzt
