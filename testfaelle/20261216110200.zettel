@@ -3,7 +3,7 @@ title: Testfälle für Schreibtischfunktion
 role: zettel
 syntax: zmk
 created: 20261216110200
-modified: 20261216112653
+modified: 20261216114625
 
 === Anforderung Ansichtswechsel: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8
 
@@ -12,6 +12,9 @@ modified: 20261216112653
 # [[TF-1 Wechsel zur alten Ansicht|20261216112100]]
 # [[TF-2 Zettel in alter Ansicht öffnen|20261216112200]]
 # [[TF-3 Zetteldaten bleiben beim Wechsel unverändert|20261216112300]]
+# [[TF-4 Zettel frei verschieben|20261216104900]]
+# [[TF-5 Reload|20261216105700]]
+# [[TF-6 Zettel am linken Rand platzieren + Neuladen|20261216111300]]
 
 === Anforderung KURZBEZEICHNUNG_2: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_2
 

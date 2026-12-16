@@ -1,0 +1,32 @@
+id: 20261216104900
+title: TF4 - Zettel frei verschieben
+role: test
+syntax: zmk
+created: 20261216104955
+
+=== Ziel
+Es wird geprüft, ob ein Zettel mit der Maus an eine andere Stelle verschoben werden kann, ohne dass andere Zettel ihre Position ändern.
+
+=== Vorbedingung
+* Der Zettelstore läuft auf Port 23123 mit einem eigenen Testverzeichnis, das nur die drei Zettel aus den Testdaten enthält.
+* Die Schreibtisch-Software wurde mit ""python app.py"" gestartet und läuft auf Port 5001.
+* Das Browserfenster ist maximiert und mindestens 1440 Pixel breit.
+* Die Seite ""http://localhost:5001"" wurde frisch geladen und der Button ""ID: aufsteigend ↑"" genau einmal angeklickt. Er zeigt jetzt ""ID: absteigend ↓"". Dadurch liegen die drei Zettel in der obersten Reihe.
+
+=== Testdaten
+Drei Zettel, in dieser Reihenfolge angelegt:
+# Titel: ""Einkaufsliste""
+# Titel: ""Vorlesungsnotizen""
+# Titel: ""Projektideen""
+
+=== Schritte
+# Einen Screenshot der Ausgangslage machen.
+# Auf die freie Fläche unter dem Titel der Karte ""Einkaufsliste"" zeigen und die linke Maustaste gedrückt halten.
+# Die Karte auf die freie Fläche rechts neben der fünften Spalte ziehen.
+# Die Maustaste loslassen.
+# Die Ansicht mit dem Screenshot vergleichen.
+
+=== Erwartetes Ergebnis
+* Die Karte ""Einkaufsliste"" liegt an der Stelle, an der die Maustaste losgelassen wurde.
+* Ihr bisheriger Platz in der obersten Reihe ist leer.
+* Die Karten ""Vorlesungsnotizen"" und ""Projektideen"" sowie alle Systemzettel liegen an derselben Stelle wie im Screenshot.

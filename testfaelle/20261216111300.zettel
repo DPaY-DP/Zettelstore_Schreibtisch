@@ -1,0 +1,32 @@
+id: 20261216111300
+title: TF6 - Zettel am linken Rand platzieren + Neuladen
+role: zettel
+syntax: zmk
+created: 20261216111301
+modified: 20261216111334
+
+=== Ziel
+Es wird geprüft, ob ein Zettel vollständig sichtbar bleibt, wenn er über den linken Rand der Arbeitsfläche hinausgezogen wird.
+
+=== Vorbedingung
+* Der Zettelstore läuft auf Port 23123 mit einem eigenen Testverzeichnis, das nur die drei Zettel aus den Testdaten enthält.
+* Die Schreibtisch-Software wurde mit ""python app.py"" gestartet und läuft auf Port 5001.
+* Das Browserfenster ist maximiert und mindestens 1440 Pixel breit.
+* Die Seite ""http://localhost:5001"" wurde frisch geladen und der Button ""ID: aufsteigend ↑"" genau einmal angeklickt. Er zeigt jetzt ""ID: absteigend ↓"". Dadurch liegen die drei Zettel in der obersten Reihe.
+
+=== Testdaten
+Drei Zettel, in dieser Reihenfolge angelegt:
+# Titel: ""Einkaufsliste""
+# Titel: ""Vorlesungsnotizen""
+# Titel: ""Projektideen""
+
+=== Schritte
+# Auf die Karte ""Einkaufsliste"" nahe ihrem rechten Rand zeigen, oberhalb des grauen Dreiecks, und die linke Maustaste gedrückt halten.
+# Die Karte nach links ziehen, bis der Mauszeiger etwa einen Zentimeter rechts neben dem linken Rand der Arbeitsfläche steht. Der größte Teil der Karte ragt jetzt über den Rand hinaus.
+# Die Maustaste loslassen.
+# Die Seite neu laden.
+
+=== Erwartetes Ergebnis
+* Nach dem Loslassen liegt die linke Kante der Karte ""Einkaufsliste"" direkt am linken Rand der Arbeitsfläche.
+* Die Karte ist vollständig sichtbar. ID und Titel sind lesbar.
+* Nach dem Neuladen liegt die Karte an derselben Stelle.
