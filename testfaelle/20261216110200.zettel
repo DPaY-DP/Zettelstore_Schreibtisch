@@ -5,7 +5,7 @@ syntax: zmk
 created: 20261216110200
 modified: 20261216121539
 
-=== Anforderung Ansichtswechsel: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8
+=== Anforderung Ansichtswechsel: [[https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8]]
 
 **Begründung:** Da es sich bei unserem Projekt um eine Erweiterung von dem Zettelstore handelt, ist es wichtig, dass der Nutzer jederzeit die Möglichkeit hat, verlustfreie Wechsel zwischen der ursprünglichen und der neuen Ansicht zu machen. Dieses Feature ist die zentrale Schnittstelle zwischen den beiden Ansichten für den Nutzer und daher ein Kernbestandteil unseres Projektes.
 
@@ -13,7 +13,7 @@ modified: 20261216121539
 # [[TF-2 Zettel in alter Ansicht öffnen|20261216112200]]
 # [[TF-3 Zetteldaten bleiben beim Wechsel unverändert|20261216112300]]
 
-=== Anforderung Verschieben: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/10
+=== Anforderung Verschieben: [[https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/10]]
 
 **Begründung:** Das ist der eigentliche Kernzweck der "Schreibtischfunktion" (Miro-Prinzip). Ohne freie räumliche Organisation auf der Arbeitsfläche liefert die neue Ansicht keinen Mehrwert gegenüber dem normalen Zettelstore.
 
@@ -21,4 +21,10 @@ modified: 20261216121539
 # [[TF-5 Position der Zettel|20261216105700]]
 # [[TF-6 Zettel am linken Rand platzieren|20261216111300]]
 
-=== Anforderung KURZBEZEICHNUNG_3: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_3
+=== Anforderung Abspeichern der Zettel: [[https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/5]]
+
+**Begründung:** Das Speichern der räumlichen Organisation lässt den User seinen Schreibtisch auch bei neuem Starten der "Schreibtischfunktion" weiterhin individuell nutzen. Diese Funktion ist also essentiell für das dauerhafte Nutzen der "Schreibtischfunktion".
+
+# [[TF-7-Reload|20261216121200]]
+# [[TF-8-fehlerhafter Datentyp in der JSON Datei|20261216122800]]
+# [[Tf-9-Zettelgröße abspeichern|20261216123400]]
