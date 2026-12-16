@@ -1,9 +1,9 @@
 id: 20261216111300
-title: TF6 - Zettel am linken Rand platzieren + Neuladen
+title: TF6 - Zettel am linken Rand platzieren
 role: zettel
 syntax: zmk
 created: 20261216111301
-modified: 20261216111334
+modified: 20261216120709
 
 === Ziel
 Es wird geprüft, ob ein Zettel vollständig sichtbar bleibt, wenn er über den linken Rand der Arbeitsfläche hinausgezogen wird.
@@ -22,11 +22,13 @@ Drei Zettel, in dieser Reihenfolge angelegt:
 
 === Schritte
 # Auf die Karte ""Einkaufsliste"" nahe ihrem rechten Rand zeigen, oberhalb des grauen Dreiecks, und die linke Maustaste gedrückt halten.
-# Die Karte nach links ziehen, bis der Mauszeiger etwa einen Zentimeter rechts neben dem linken Rand der Arbeitsfläche steht. Der größte Teil der Karte ragt jetzt über den Rand hinaus.
+# Die Karte waagerecht nach links ziehen, bis der Mauszeiger etwa einen Zentimeter rechts neben dem linken Rand der Arbeitsfläche steht. Der größte Teil der Karte ragt jetzt über den Rand hinaus.
 # Die Maustaste loslassen.
-# Die Seite neu laden.
+# Die Position der Karte ""Einkaufsliste"" prüfen.
+# Die Karte ""Einkaufsliste"" auf die freie Fläche rechts neben der fünften Spalte ziehen und loslassen.
+# Prüfen, ob die Karte ""Projektideen"" wieder sichtbar ist.
 
 === Erwartetes Ergebnis
-* Nach dem Loslassen liegt die linke Kante der Karte ""Einkaufsliste"" direkt am linken Rand der Arbeitsfläche.
-* Die Karte ist vollständig sichtbar. ID und Titel sind lesbar.
-* Nach dem Neuladen liegt die Karte an derselben Stelle.
+* Nach Schritt 3 liegt die linke Kante der Karte ""Einkaufsliste"" direkt am linken Rand der Arbeitsfläche.
+* Die Karte ""Einkaufsliste"" ist vollständig sichtbar. ID und Titel sind lesbar. Sie verdeckt die Karte ""Projektideen"".
+* Nach Schritt 5 ist die Karte ""Projektideen"" wieder sichtbar und liegt unverändert links oben in der ersten Spalte.

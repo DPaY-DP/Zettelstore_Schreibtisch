@@ -1,17 +1,19 @@
 id: 20261216105700
-title: TF5 - Reload
+title: TF5 - Position der Zettel
 role: zettel
 syntax: zmk
 created: 20261216105745
+modified: 20261216121419
 
 === Ziel
-Es wird geprüft, ob die neue Position eines verschobenen Zettels nach dem Reload der Seite und nach einem Neustart der Schreibtisch-Software erhalten bleibt.
+Es wird geprüft, ob alle anderen Zettel an ihrer Position bleiben, wenn ein Zettel verschoben wird.
 
 === Vorbedingung
-* Der Zettelstore läuft auf Port 23123 mit einem eigenen Testverzeichnis, das nur die drei Zettel aus den Testdaten enthält.
+* Der Zettelstore läuft auf Port 23123. Die drei Zettel aus den Testdaten sind die zuletzt angelegten Zettel.
 * Die Schreibtisch-Software wurde mit ""python app.py"" gestartet und läuft auf Port 5001.
 * Das Browserfenster ist maximiert und mindestens 1440 Pixel breit.
-* Die Seite ""http://localhost:5001"" wurde frisch geladen und der Button ""ID: aufsteigend ↑"" genau einmal angeklickt. Er zeigt jetzt ""ID: absteigend ↓"". Dadurch liegen die drei Zettel in der obersten Reihe.
+* Die Seite ""http://localhost:5001"" ist im Browser geöffnet.
+* Der Sortier-Button wurde mindestens einmal angeklickt und zeigt ""ID: absteigend ↓"". Dadurch liegen die drei Zettel in der obersten Reihe.
 
 === Testdaten
 Drei Zettel, in dieser Reihenfolge angelegt:
@@ -20,13 +22,12 @@ Drei Zettel, in dieser Reihenfolge angelegt:
 # Titel: ""Projektideen""
 
 === Schritte
-# Die Karte ""Einkaufsliste"" an der freien Fläche unter dem Titel anfassen, auf die freie Fläche rechts neben der fünften Spalte ziehen und loslassen.
-# Einen Screenshot der neuen Position machen.
-# Die Seite mit der Taste F5 neu laden und die Position mit dem Screenshot vergleichen.
-# Die Schreibtisch-Software im Terminal mit Strg+C beenden.
-# Die Schreibtisch-Software mit ""python app.py"" neu starten.
-# Die Seite ""http://localhost:5001"" erneut öffnen und die Position mit dem Screenshot vergleichen.
+# Einen Screenshot der Ausgangslage machen.
+# Die Karte ""Einkaufsliste"" an der freien Fläche unter dem Titel anfassen und auf die freie Fläche rechts neben der fünften Spalte ziehen.
+# Die Maustaste loslassen.
+# Die Positionen aller anderen Karten mit dem Screenshot vergleichen.
 
 === Erwartetes Ergebnis
-* Nach dem Neuladen liegt die Karte ""Einkaufsliste"" an derselben Stelle wie im Screenshot.
-* Nach dem Neustart liegt die Karte ""Einkaufsliste"" ebenfalls an derselben Stelle wie im Screenshot.
+* Die Karten ""Projektideen"" und ""Vorlesungsnotizen"" liegen an derselben Stelle wie im Screenshot.
+* Auch alle übrigen Karten liegen an derselben Stelle wie im Screenshot.
+* Keine andere Karte ist in die Lücke nachgerückt, die ""Einkaufsliste"" hinterlassen hat.

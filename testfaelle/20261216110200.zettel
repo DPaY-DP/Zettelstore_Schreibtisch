@@ -3,19 +3,22 @@ title: Testfälle für Schreibtischfunktion
 role: zettel
 syntax: zmk
 created: 20261216110200
-modified: 20261216120253
+modified: 20261216121539
 
-=== Anforderung Ansichtswechsel: [[https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8]]
+=== Anforderung Ansichtswechsel: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/8
 
 **Begründung:** Da es sich bei unserem Projekt um eine Erweiterung von dem Zettelstore handelt, ist es wichtig, dass der Nutzer jederzeit die Möglichkeit hat, verlustfreie Wechsel zwischen der ursprünglichen und der neuen Ansicht zu machen. Dieses Feature ist die zentrale Schnittstelle zwischen den beiden Ansichten für den Nutzer und daher ein Kernbestandteil unseres Projektes.
 
 # [[TF-1 Wechsel zur alten Ansicht|20261216112100]]
 # [[TF-2 Zettel in alter Ansicht öffnen|20261216112200]]
 # [[TF-3 Zetteldaten bleiben beim Wechsel unverändert|20261216112300]]
-# [[TF-4 Zettel frei verschieben|20261216104900]]
-# [[TF-5 Reload|20261216105700]]
-# [[TF-6 Zettel am linken Rand platzieren + Neuladen|20261216111300]]
 
-=== Anforderung KURZBEZEICHNUNG_2: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_2
+=== Anforderung Verschieben: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/10
+
+**Begründung:** Das ist der eigentliche Kernzweck der "Schreibtischfunktion" (Miro-Prinzip). Ohne freie räumliche Organisation auf der Arbeitsfläche liefert die neue Ansicht keinen Mehrwert gegenüber dem normalen Zettelstore.
+
+# [[TF-4 Zettel frei verschieben|20261216104900]]
+# [[TF-5 Position der Zettel|20261216105700]]
+# [[TF-6 Zettel am linken Rand platzieren|20261216111300]]
 
 === Anforderung KURZBEZEICHNUNG_3: https://github.com/DPaY-DP/Zettelstore_Schreibtisch/issues/NR_3
